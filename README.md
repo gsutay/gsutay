@@ -14,6 +14,7 @@ breaking developer flow, and turning security policy into tooling that teams ado
 |---|---|---|
 | **[github-app-ci-auth](https://github.com/gsutay/github-app-ci-auth)** | Replaces PATs in GitHub Actions CI with per-team, read-only GitHub Apps: a composite action plus a one-command onboarding script | Least privilege enforced in code, fail-closed token scope checks, keys that never touch disk, self-service rollout across an enterprise's CI teams |
 | **[gh-cli-oauth-setup](https://github.com/gsutay/gh-cli-oauth-setup)** | Moves developers from PATs to expiring GitHub CLI OAuth in the OS keyring on Linux, macOS and Windows, and proves private-repo access | Cross-platform engineering, credential-safe logging, honest validation, reproducible and attested releases |
+| **[detect-secrets-enterprise](https://github.com/gsutay/detect-secrets-enterprise)** | Rolls out secret scanning with detect-secrets across a GitHub Enterprise: a hash-locked, one-command developer setup for Linux, macOS and Windows, plus the phased rollout playbook | Measured noise reduction that also closes a detection gap, supply-chain locked installs, enforcement designed around rulesets with a pause switch |
 | **[repo-stats](https://github.com/gsutay/repo-stats)** | Archives GitHub traffic beyond the 14-day window and renders usage stats and badges | Dogfooding the GitHub App pattern on my own account |
 
 Each repository is documented for people *and* AI coding agents (`AGENTS.md`, decision logs,
